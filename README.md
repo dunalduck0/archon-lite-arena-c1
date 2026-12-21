@@ -11,3 +11,4 @@ Test-data repository for the c1 contestant of the Archon-Lite arena. Archon-Lite
 `scripts/setup-test-repo.ts` on the `arena/c1-opus` branch of `dunalduck0/archon-lite` creates and checks this setup. `docs/design-docs/test-repository.md` on that branch describes it.
 
 Smoke check of the setup (closed unmerged).
+Second push.
