@@ -9,3 +9,5 @@ Test-data repository for the c1 contestant of the Archon-Lite arena. Archon-Lite
 - The `main protection` ruleset on the default branch requires a pull request with 1 approving review and dismisses stale reviews on push. It requires `test` to pass on a branch that is up to date with `main`, and it blocks force pushes and deletion. Nobody can bypass it.
 
 `scripts/setup-test-repo.ts` on the `arena/c1-opus` branch of `dunalduck0/archon-lite` creates and checks this setup. `docs/design-docs/test-repository.md` on that branch describes it.
+
+Smoke check of the setup (closed unmerged).
