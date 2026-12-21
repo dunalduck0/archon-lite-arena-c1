@@ -1,6 +1,6 @@
-// Small, dependency-free helpers the agent extends in Archon-Lite's live scenarios.
+// Small, dependency-free helpers the agent extends in Archon-Lite's live scenarios (CommonJS).
 
-export function slugify(text) {
+function slugify(text) {
   return String(text)
     .toLowerCase()
     .trim()
@@ -8,7 +8,8 @@ export function slugify(text) {
     .replace(/^-+|-+$/g, "");
 }
 
-export function wordCount(text) {
-  const words = String(text).trim().split(/\s+/).filter(Boolean);
-  return words.length;
+function wordCount(text) {
+  return String(text).trim().split(/\s+/).filter(Boolean).length;
 }
+
+module.exports = { slugify, wordCount };

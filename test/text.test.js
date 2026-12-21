@@ -1,6 +1,6 @@
-import assert from "node:assert/strict";
-import test from "node:test";
-import { slugify, wordCount } from "../src/text.js";
+const assert = require("node:assert/strict");
+const test = require("node:test");
+const { slugify, wordCount } = require("../src/text.js");
 
 test("slugify lowercases and joins words with single dashes", () => {
   assert.equal(slugify("  Hello, World!  "), "hello-world");

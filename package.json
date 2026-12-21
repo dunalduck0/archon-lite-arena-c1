@@ -2,7 +2,6 @@
   "name": "archon-lite-arena-c1",
   "version": "0.0.0",
   "private": true,
-  "type": "module",
   "description": "Test-data repository for the c1 Archon-Lite contestant.",
   "engines": {
     "node": ">=24"
